@@ -1,0 +1,3 @@
+night_enabled,total_orders,delivered_orders,cancelled_orders,refunded_orders,cancellation_rate_pct
+False,129855,122918,3157,3780,2.431173231681491
+True,205792,194063,5504,6225,2.6745451718239774

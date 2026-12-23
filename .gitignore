@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+*.log
+.DS_Store
+.streamlit/secrets.toml
+.env.*
+data/raw/*.csv
+data/processed/*.csv
+zippto_dataset.zip
+reports/analysis/experiment_user_level.csv
+reports/refund_reconciliation.csv

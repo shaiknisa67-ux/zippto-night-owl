@@ -1,0 +1,3 @@
+time_period,total_orders,delivered_orders,cancelled_orders,refunded_orders,average_gmv,average_delivery_minutes,cancellation_rate_pct
+Day,270151,258465,6666,5020,559.1192531584188,9.121432302245951,2.467508911682726
+Night,65496,58516,1995,4985,458.8774728227678,10.821194203294825,3.0459875412238913

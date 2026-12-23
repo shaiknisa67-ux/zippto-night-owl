@@ -1,0 +1,10 @@
+{
+    "raw_order_rows": 340249,
+    "duplicate_rows_removed": 3702,
+    "unique_orders_after_deduplication": 336547,
+    "test_rows_excluded": 900,
+    "delivered_orders": 316981,
+    "cancelled_orders": 8661,
+    "refund_rows": 10005,
+    "unmatched_refunds": 0
+}

@@ -1,0 +1,13 @@
+question,answer,query
+1,"316,981 delivered orders",Count unique delivered order IDs in delivered_orders.csv across all 16 weeks.
+2,"{""Bengaluru"": 32123771.74, ""Mumbai"": 29164027.49, ""Gurugram"": 17017372.66, ""Hyderabad"": 16815852.52}",Delivered GMV plus linked negative refund GMV by original order city since launch; rank descending.
+3,16.89%,Delivered orders placed from 00:00 through 04:59 IST divided by all delivered orders since launch.
+4,"{""Day"": 575.3, ""Night"": 475.08}",Mean delivered-order GMV by official day/night period since launch.
+5,"{""Day"": 66.58, ""Night"": 80.31}","Delivered orders with delivered_minutes <= promised_minutes divided by delivered orders, by period."
+6,"{""Day"": 94.88, ""Night"": -24.36}","Gross margin on discounted goods plus delivery fees, less refund gross-margin adjustments, rider costs, packaging, and all night-enabled store-night costs; divided by delivered orders."
+7,Hyderabad,"Calculate night contribution per delivered order by city, including each city's night-enabled store costs; select the lowest."
+8,85.72%,Customers with at least two delivered night orders divided by customers with at least one delivered night order since launch.
+9,"{""Day"": 1.81, ""Night"": 2.72}","Absolute linked refunded GMV divided by delivered GMV, grouped by original order period."
+10,3702,Read duplicate_rows_removed from the cleaning summary.
+11,102224,"Count raw created_at timestamps ending in Z, indicating UTC timestamps."
+12,"{""free_delivery_orders_per_user"": 0.7467, ""control_orders_per_user"": 0.6501, ""lift_pct"": 14.85}",Delivered night orders since launch divided by all assigned users in each experiment group; calculate relative treatment-versus-control lift.

@@ -1,0 +1,2 @@
+treatment_users,control_users,treatment_orders_per_user,control_orders_per_user,difference_orders_per_user,observed_lift_pct,difference_ci_low,difference_ci_high,lift_ci_low_pct,lift_ci_high_pct,welch_t_statistic,welch_degrees_freedom,p_value
+21098,20902,0.74670584889563,0.6501291742416994,0.0965766746539306,14.85499781894516,0.06696001601422705,0.12619333329363416,10.055777252202674,19.731772084020275,6.391413745619907,41543.08308187059,1.6609750493178342e-10
