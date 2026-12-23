@@ -97,7 +97,7 @@ zippto-night-owl/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/shaiknisa67-ux/zippto-night-owl.git
 ```
 
 ### 2. Open the project folder
@@ -109,7 +109,7 @@ cd zippto-night-owl
 ### 3. Install dependencies
 
 ```bash
-pip install streamlit pandas plotly
+pip install -r requirements.txt
 ```
 
 ### 4. Run the dashboard
