@@ -158,3 +158,17 @@ not definitive causal proof.
 - reports/analysis/official_night_city_contribution.csv
 - reports/analysis/official_experiment_results.csv
 - reports/experiment_validation.md
+
+## 6. AI Assistance and Human Verification
+
+### Where AI helped
+AI assistance was used during project development to support Python and Streamlit code review, dashboard presentation, documentation, and interpretation of business findings.
+
+### How the work was checked
+AI-assisted outputs were not treated as authoritative. Business metrics were checked against the cleaned datasets and generated analysis CSV files. Data-cleaning counts, contribution calculations, experiment statistics, and dashboard outputs were reviewed against the project code and source data.
+
+### One limitation identified
+During the final audit, a mismatch was identified in the night-order definition. The original business brief describes night hours as 00:00 to 04:00 IST, while the analysis code classifies the full 04:00 hour, through 04:59, as night. This requires confirmation against the intended business definition before the results can be considered fully aligned with the brief.
+
+### Human judgment
+AI assistance supported the work, but final decisions about metric definitions, financial interpretation, experiment limitations, and business recommendations require human review and validation.
